@@ -1,0 +1,151 @@
+/* Estilos de Cuerpo y Titulo principal */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+    font-size: 1.5em; /* Un poco más grande que h1 */
+  
+h1 {
+    font-size: 2em; /* Tamaño de fuente de h1 */
+}
+
+/* Estilos para el logo y el Slogan */
+
+.logo {
+  text-align: center;
+  padding-top: 50px;
+}
+
+.slogan {
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Estilos para el menú */
+
+.boton-productos {
+  background-color: #ff5733; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 10px 20px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  text-align: center;
+ 
+}
+  
+  .boton-productos:hover {
+    background-color: #6c757d; /* Cambia el color de fondo al pasar el mouse */
+  
+  }
+
+.boton-contactos {
+  background-color: #0e5beb; /* Color para contactos */
+  color: #fff; /* Color del texto */
+  padding: 10px 20px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+  margin-left: 2px;
+  text-align: center;
+}
+.boton-contactos:hover {
+  background-color: #6c757d; /* Cambia el color de fondo al pasar el mouse */
+}
+
+}
+
+/* Efecto al pasar el mouse */
+.boton-productos:hover,
+.boton-contactos:hover {
+  opacity: 0.8; /* Reduce la opacidad para dar un efecto visual */
+}
+
+.volver{
+  background-color: hsl(11, 100%, 60%); /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 10px 20px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.volver:hover{
+  opacity: 0.8;
+}
+
+.volvercon{
+  background-color: #ff2f00; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 10px 20px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.volvercon:hover{
+  opacity: 0.8;
+}
+
+.modificarcon{
+  background-color: #39f300; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 2px 6px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.modificarcon:hover{
+  opacity: 0.8;
+}
+
+
+.dele{
+  background-color: #263023; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 2px 6px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.dele:hover{
+  opacity: 0.8;
+}
+
+.modproducto{
+  background-color: #39f300; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 2px 6px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.modproducto:hover{
+  opacity: 0.8;
+}
+
+.elimproducto{
+  background-color: #263023; /* Color para productos */
+  color: #fff; /* Color del texto */
+  padding: 2px 6px; /* Espacio alrededor del texto */
+  border-radius: 10px; /* Esquinas redondeadas */
+  text-decoration: none; /* Quita el subrayado del enlace */
+}
+.elimproducto:hover{
+  opacity: 0.8;
+}
+/* Estilos para el Navbar */
+
+nav {
+  background-color: #252121;
+  color: #fff;
+  padding: 10px;
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+nav ul li {
+  display: inline;
+  margin-right: 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
